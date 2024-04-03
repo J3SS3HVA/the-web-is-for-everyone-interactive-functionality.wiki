@@ -8,4 +8,5 @@
 
 ✅ Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
 
- Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
+✅ Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast.<br> 
+    Readme: [css](https://github.com/J3SS3HVA/the-web-is-for-everyone-interactive-functionality/blob/main/README.md#css)
